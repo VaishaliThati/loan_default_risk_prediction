@@ -43,11 +43,11 @@ Everything is in one Jupyter notebook, organized into 12 phases:
 
 ## Charts
 
-![Default rate by loan purpose](Downloads/default_rate_by_purpose.png)
+![Default rate by loan purpose](images/default_rate_by_purpose.png)
 
-![Precision-recall tradeoff for Logistic Regression](Downloads/precision_recall_tradeoff.png)
+![Precision-recall tradeoff for Logistic Regression](images/precision_recall_tradeoff.png)
 
-![Top 15 most important features, Random Forest](Downloads/feature_importance.png)
+![Top 15 most important features, Random Forest](images/feature_importance.png)
 
 ## Model Results
 
