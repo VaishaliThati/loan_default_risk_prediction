@@ -41,6 +41,14 @@ Everything is in one Jupyter notebook, organized into 12 phases:
 - **Cross-validation showed my 64% recall was optimistic.** Across 5 folds, recall was 50.4% ± 11.5%. The test set had only 28 defaulters, so the single split was noisy.
 - **Hyperparameter tuning (GridSearchCV on `C`) gave no gain.** The default was already optimal, which suggests the ceiling comes from the data and the imbalance, not from tuning.
 
+## Charts
+
+![Default rate by loan purpose](Downloads/default_rate_by_purpose.png)
+
+![Precision-recall tradeoff for Logistic Regression](Downloads/precision_recall_tradeoff.png)
+
+![Top 15 most important features, Random Forest](Downloads/feature_importance.png)
+
 ## Model Results
 
 | Model | Accuracy | Precision | Recall | ROC-AUC |
